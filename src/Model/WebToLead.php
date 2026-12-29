@@ -28,7 +28,7 @@
  * @copyright 2026 PORTOSPIRE
  * @license   LGPL 3
  * @version   GIT: 0.1.6.2
- * @link      https://portospire.com 
+ * @link      https://portospire.github.io/ 
  */
 
 namespace PortoSpire\SuiteCRMClient\Model;
@@ -44,7 +44,7 @@ use \PortoSpire\SuiteCRMClient\Model\WebToPerson;
  * @copyright 2026 PORTOSPIRE
  * @license   LGPL 3
  * @version   Release: 0.1.6.2
- * @link      https://coderepo.portospire.com/#git_repo_name
+ * @link      https://portospire.github.io/ 
  * @since     Class available since Release 0.0.1
  */
 class WebToLead extends WebToPerson
