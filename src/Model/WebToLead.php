@@ -27,8 +27,8 @@
  * @author    Andrew Wallace <andrew.wallace@portospire.com>
  * @copyright 2026 PORTOSPIRE
  * @license   LGPL 3
- * @version   GIT: 0.1.6.1
- * @link      https://portospire.com 
+ * @version   GIT: 0.1.6.2
+ * @link      https://portospire.github.io/ 
  */
 
 namespace PortoSpire\SuiteCRMClient\Model;
@@ -43,8 +43,8 @@ use \PortoSpire\SuiteCRMClient\Model\WebToPerson;
  * @author    Andrew Wallace <andrew.wallace@portospire.com>
  * @copyright 2026 PORTOSPIRE
  * @license   LGPL 3
- * @version   Release: 0.1.6.1
- * @link      https://coderepo.portospire.com/#git_repo_name
+ * @version   Release: 0.1.6.2
+ * @link      https://portospire.github.io/ 
  * @since     Class available since Release 0.0.1
  */
 class WebToLead extends WebToPerson
